@@ -26,7 +26,7 @@ toc:
 <figcaption style="text-align: justify;">Figure 1. The science of automated science connects the diagnosis of epistemic risks, human understanding, and institutional design to advance rigor, correctness, and accountability.</figcaption>
 </figure>
 
-*PDF of my [research statement](/assets/pdf/research.pdf).*
+*PDF of my [research statement](/assets/pdf/research.pdf) and [slides](/assets/pdf/slides/norms-of-integrity-small.pdf).*
 
 Automated systems based on artificial intelligence (AI) have produced impressive results – from resolving long-standing mathematical problems to designing nanobodies against COVID-19 – yet they often struggle to follow basic principles of scientific integrity, such as "Don't $p$-hack" <d-cite key="luoMoreYouAutomate2026"/> and "Check your datasets" <d-cite key="gyevnarDistributedDenialScience2026"/>.
 Motivated by research into machine behavior <d-cite key="rahwanMachineBehaviour2019"/> and the risks of illusory understanding~ <d-cite key="messeriArtificialIntelligenceIllusions2024"/>, my work **investigates how to uphold scientific integrity in automated science by making it rigorous, correct, and accountable.** I run controlled experiments with AI systems and human participants to identify epistemic risks to the credibility of scientific evidence, design algorithmic mitigations, and evaluate infrastructure that supports human judgment and responsibility. My goal is to build **automated science that warrants the trust of the people it supports**, towards which I have contributed interdisciplinary work that bridges three key areas (Figure 1.):
