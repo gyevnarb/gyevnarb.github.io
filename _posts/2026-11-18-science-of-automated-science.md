@@ -26,7 +26,7 @@ toc:
 <figcaption style="text-align: justify;">Figure 1. The science of automated science connects the diagnosis of epistemic risks, human understanding, and institutional design to advance rigor, correctness, and accountability.</figcaption>
 </figure>
 
-*PDF of my [research statement](/assets/pdf/research-statement.pdf).*
+*PDF of my [research statement](/assets/pdf/research.pdf).*
 
 Automated systems based on artificial intelligence (AI) have produced impressive results – from resolving long-standing mathematical problems to designing nanobodies against COVID-19 – yet they often struggle to follow basic principles of scientific integrity, such as "Don't $p$-hack" <d-cite key="luoMoreYouAutomate2026"/> and "Check your datasets" <d-cite key="gyevnarDistributedDenialScience2026"/>.
 Motivated by research into machine behavior <d-cite key="rahwanMachineBehaviour2019"/> and the risks of illusory understanding~ <d-cite key="messeriArtificialIntelligenceIllusions2024"/>, my work **investigates how to uphold scientific integrity in automated science by making it rigorous, correct, and accountable.** I run controlled experiments with AI systems and human participants to identify epistemic risks to the credibility of scientific evidence, design algorithmic mitigations, and evaluate infrastructure that supports human judgment and responsibility. My goal is to build **automated science that warrants the trust of the people it supports**, towards which I have contributed interdisciplinary work that bridges three key areas (Figure 1.):
@@ -88,14 +88,14 @@ My work addresses these questions directly by (1) introducing **solutions for a 
 
 <figure id="fig-grecaptcha" style="float: right; width: 33%; margin: 0 0 1rem 1rem;">
   <img src="/assets/img/blog/grecaptcha.svg" alt="Mean greCAPTCHA scores for participants' own versus unfamiliar papers" style="width: 100%;">
-  <figcaption><strong>Figure 2.</strong> Mean greCAPTCHA score for each participant answering questions about their own and unfamiliar papers; n = 31 with AUC = 0.9.</figcaption>
+  <figcaption><strong>Figure 2.</strong> Mean greCAPTCHA score for each participant answering questions about their own and unfamiliar papers; n = 31 with AUC = 0.934.</figcaption>
 </figure>
 
 **Assessing whether authors understand their work** <d-cite key="payanGreCAPTCHAAssessingUnderstanding2026"></d-cite>**.**
 Automated science makes it easy to produce research artifacts (e.g., manuscripts, code, or slides) that their authors have not verified.
 This issue affects every institution that relies on submitted work to assess expertise or award credit, from scientific publishing to hiring.
 Drawing on educational psychology, I co-developed **greCAPTCHA**, a platform that generates and evaluates tests of people's capacity to verify their own artifacts.
-In a proctored study with semi-structured interviews involving 31 academics, greCAPTCHA distinguished responses about participants' own papers from responses about unfamiliar papers ([Figure 2](#fig-grecaptcha); AUC 0.9), providing initial evidence that greCAPTCHA can assess manuscript-specific understanding.
+In a proctored study with semi-structured interviews involving 31 academics, greCAPTCHA distinguished responses about participants' own papers from responses about unfamiliar papers ([Figure 2](#fig-grecaptcha); AUC 0.934), providing initial evidence that greCAPTCHA can assess manuscript-specific understanding.
 In the interviews, participants reported positive experiences, remarking on its construct validity while suggesting important changes before deployment.
 greCAPTCHA is free to use online at [grecaptcha.com](https://grecaptcha.com), and we are working with university courses and academic venues to deploy it.
 
