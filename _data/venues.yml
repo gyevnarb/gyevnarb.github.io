@@ -6,6 +6,7 @@
 "IEEE ICRA": { url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra, kind: conference }
 "IEEE IROS": { url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros, kind: conference }
 "IJCAI": { url: https://www.ijcai.org/, kind: conference }
+"NeurIPS": { url: https://neurips.cc/, kind: conference }
 "RLDM": { url: https://rldm.org/, kind: conference }
 "Entropy": { url: https://www.mdpi.com/journal/entropy, kind: journal }
 "IEEE T-ITS": { url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979, kind: journal }
